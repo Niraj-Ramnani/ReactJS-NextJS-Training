@@ -1,14 +1,26 @@
 import { useState } from "react";
 
-function TodoForm({ addTodo }) {
+interface TodoFormProps {
+  addTodo: (task: string) => void;
+}
+
+function TodoForm({ addTodo }: TodoFormProps) {
   const [task, setTask] = useState("");
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
+  const handleSubmit = (
+    event: React.FormEvent<HTMLFormElement>
+  ) => {
+    event.preventDefault();
 
     addTodo(task);
 
     setTask("");
+  };
+
+  const handleInputChange = (
+    event: React.ChangeEvent<HTMLInputElement>
+  ) => {
+    setTask(event.target.value);
   };
 
   return (
@@ -17,7 +29,7 @@ function TodoForm({ addTodo }) {
         type="text"
         placeholder="Enter a new task..."
         value={task}
-        onChange={(e) => setTask(e.target.value)}
+        onChange={handleInputChange}
       />
 
       <button type="submit">

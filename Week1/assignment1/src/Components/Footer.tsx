@@ -1,4 +1,10 @@
-function Footer({ todos }) {
+import type { Todo } from "../todo";
+
+interface FooterProps {
+  todos: Todo[];
+}
+
+function Footer({ todos }: FooterProps) {
   const total = todos.length;
 
   const completed = todos.filter(

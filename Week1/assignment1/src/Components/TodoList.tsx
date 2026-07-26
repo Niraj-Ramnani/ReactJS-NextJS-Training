@@ -1,6 +1,17 @@
 import TodoItem from "./TodoItem";
+import type { Todo } from "../todo";
 
-function TodoList({ todos, deleteTodo, toggleComplete }) {
+interface TodoListProps {
+  todos: Todo[];
+  deleteTodo: (id: number) => void;
+  toggleComplete: (id: number) => void;
+}
+
+function TodoList({
+  todos,
+  deleteTodo,
+  toggleComplete,
+}: TodoListProps) {
   return (
     <div className="todo-list">
       {todos.length === 0 ? (

@@ -6,15 +6,15 @@ import TodoForm from "./Components/TodoForm";
 import TodoList from "./Components/TodoList";
 import Footer from "./Components/Footer";
 
-function App() {
-  const [todos, setTodos] = useState([
-    
-  ]);
+import type { Todo } from "./todo";
 
-  const addTodo = (task) => {
+function App() {
+  const [todos, setTodos] = useState<Todo[]>([]);
+
+  const addTodo = (task: string): void => {
     if (task.trim() === "") return;
 
-    const newTodo = {
+    const newTodo: Todo = {
       id: Date.now(),
       text: task,
       completed: false,
@@ -23,11 +23,11 @@ function App() {
     setTodos([...todos, newTodo]);
   };
 
-  const deleteTodo = (id) => {
+  const deleteTodo = (id: number): void => {
     setTodos(todos.filter((todo) => todo.id !== id));
   };
 
-  const toggleComplete = (id) => {
+  const toggleComplete = (id: number): void => {
     setTodos(
       todos.map((todo) =>
         todo.id === id

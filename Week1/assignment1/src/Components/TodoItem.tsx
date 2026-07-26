@@ -1,4 +1,16 @@
-function TodoItem({ todo, deleteTodo, toggleComplete }) {
+import type { Todo } from "../todo";
+
+interface TodoItemProps {
+  todo: Todo;
+  deleteTodo: (id: number) => void;
+  toggleComplete: (id: number) => void;
+}
+
+function TodoItem({
+  todo,
+  deleteTodo,
+  toggleComplete,
+}: TodoItemProps) {
   return (
     <div className="todo-item">
       <div className="task">
