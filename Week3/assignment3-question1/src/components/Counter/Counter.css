@@ -1,0 +1,25 @@
+.counter-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.counter-container h1 {
+  margin-bottom: 20px;
+}
+
+.counter-container h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button-container button {
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}

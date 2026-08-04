@@ -1,0 +1,12 @@
+.status-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.status-container h1 {
+  margin-bottom: 20px;
+}
+
+.status-container h2 {
+  color: green;
+}

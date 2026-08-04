@@ -1,0 +1,52 @@
+.form-container {
+  width: 350px;
+  margin: 50px auto;
+}
+
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-container input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.form-container button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.error-message {
+  margin-top: -10px;
+  color: red;
+  font-size: 14px;
+}
+
+.submitted-users {
+  margin-top: 30px;
+}
+
+.submitted-users h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.user-card {
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.user-card p {
+  margin: 6px 0;
+}
