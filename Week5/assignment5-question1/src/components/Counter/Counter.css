@@ -1,0 +1,31 @@
+.counter-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.counter-container h1 {
+  margin-bottom: 20px;
+}
+
+.counter-value {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.counter-buttons button {
+  width: 50px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+}
